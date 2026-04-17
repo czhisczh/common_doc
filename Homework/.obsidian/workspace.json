@@ -1,0 +1,211 @@
+{
+  "main": {
+    "id": "3ca35d8f2f344ea1",
+    "type": "split",
+    "children": [
+      {
+        "id": "c2f4b1632597f6d8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "18dfb034586b6294",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "学习方式.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "学习方式"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "dc6be85231a106d6",
+    "type": "split",
+    "children": [
+      {
+        "id": "21eaf95d41cf4531",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bb797a002407b3ce",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "c0da92c10e759950",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "52fcba00206b79a5",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ef2cd7c5611a80fb",
+    "type": "split",
+    "children": [
+      {
+        "id": "95be0e0447c397e5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4bcb014465db9f0b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "学习笔记.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "学习笔记 的反向链接列表"
+            }
+          },
+          {
+            "id": "f4a59249e7624cd1",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "学习笔记.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "学习笔记 的出链列表"
+            }
+          },
+          {
+            "id": "81c4ac0e60be4806",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "c07dec12ebd183e2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "42b9eec44e3b8a91",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "学习笔记.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "学习笔记 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "18dfb034586b6294",
+  "lastOpenFiles": [
+    "学习笔记.md",
+    "高代B往年试卷.pdf",
+    "学习方式.md",
+    "高等代数B教材2026.pdf",
+    "高代作业整理（前六周）/第五周/3.27(3).png",
+    "高代作业整理（前六周）/第三周/2.53_A.png",
+    "高代作业整理（前六周）/第三周/2.48_第一个矩阵.png",
+    "高代作业整理（前六周）/第六周/3.17.png",
+    "高代作业整理（前六周）/第五周/3.33.png",
+    "高代作业整理（前六周）/第四周/3.28.png",
+    "高代作业整理（前六周）/第三周/2.34.png",
+    "高代作业整理（前六周）/第六周/3.40.png",
+    "高代作业整理（前六周）/第六周/3.12.png",
+    "高代作业整理（前六周）/第六周/3.8.png",
+    "高代作业整理（前六周）/第四周",
+    "高代作业整理（前六周）/第六周",
+    "高代作业整理（前六周）/第五周",
+    "高代作业整理（前六周）/第二周",
+    "高代作业整理（前六周）/第三周",
+    "高代作业整理（前六周）/第一周",
+    "高代作业整理（前六周）",
+    "已提交/蔡智恒_202218110132_金工 2201_0413.pdf"
+  ]
+}
